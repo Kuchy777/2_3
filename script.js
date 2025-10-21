@@ -13,7 +13,7 @@
         answer.innerHTML = JSON.stringify(array);
       })
   })
-
+  //zmienione
   cw1.addEventListener("click", function() {
 
     answer.innerHTML = 'Loading...'

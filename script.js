@@ -15,14 +15,14 @@
   })
 
   cw1.addEventListener("click", function() {
-    alert('Loading...')
+
     answer.innerHTML = 'Loading...'
-    fetch('https://jsonplaceholder.typicode.com/posts ')
+    fetch('https://my-json-server.typicode.com/Kuchy777/2_3/posts')
       .then(response => response.json())
       .then(array => {
         let html = '';
         array.forEach(element => {
-          html += `<h3>${element.title}</h3> <div>${element.body}</div>`;
+          html += `<h3>${element.title}</h3>`;
         })
         answer.innerHTML = html;
         console.log(array)
@@ -59,7 +59,9 @@
         answer.innerHTML = `Dodano nowy post o ID = ${data.id}`;
         console.log(data)
       })
-    //
+
   })
 
+
+  //https://github.com/Kuchy777/2_3/blob/main/db.json
 })();
